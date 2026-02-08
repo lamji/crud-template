@@ -32,6 +32,8 @@ const { setupSocketHandlers } = require('./utils/socketHandlers');
 
 // const resumeRoutes = require('./routes/resume');
 const paymentRoutes = require('./routes/payments');
+const bookingRoutes = require('./routes/bookings');
+const carRoutes = require('./routes/cars');
 
 /**
  * Custom Middleware
@@ -152,6 +154,8 @@ db.then(() => {
   // app.use('/api/products', productRoutes);
   // app.use('/api/pos', posRoutes);
   app.use('/api/payments', paymentRoutes);
+  app.use('/api/bookings', bookingRoutes);
+  app.use('/api/cars', carRoutes);
   // app.use('/api/resume', resumeRoutes);
 
 
